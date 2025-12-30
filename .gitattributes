@@ -1,0 +1,2 @@
+*.zip filter=lfs diff=lfs merge=lfs -text
+hot_ore_not.zip filter=lfs diff=lfs merge=lfs -text
